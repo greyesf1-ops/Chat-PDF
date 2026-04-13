@@ -1,0 +1,8 @@
+streamlit>=1.33
+pypdf>=4.2
+openai>=1.30
+numpy>=1.26
+python-dotenv>=1.0
+tenacity>=8.2
+langchain-text-splitters>=0.2
+faiss-cpu>=1.8.0; platform_system != "Windows"
