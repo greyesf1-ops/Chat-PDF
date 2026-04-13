@@ -66,3 +66,8 @@ python -m streamlit run app.py
 
 - cuando el LLM se llama o como tipo pdf se puede llegar a complicar o lo devuelve como tipo texto entonces es necesario implementar un sistema OCR que en esta version no esta disponible.
 - La app evita responder con el LLM si la similitud del mejor chunk es baja (umbral configurable) para reducir alucinaciones.
+
+  ## preguntas para el pdf
+  - ¿Qué elementos son indispensables para que un documento sea considerado un título de crédito válido?
+  - ¿Cuáles son las consecuencias legales y plazos de presentación de un cheque para su pago?
+    
